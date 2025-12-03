@@ -1,0 +1,5 @@
+Row 2 File Offset 75 ErrorFile Offset 0 - HRESULT 0x80020005
+Row 3 File Offset 110 ErrorFile Offset 35 - HRESULT 0x80020005
+Row 4 File Offset 145 ErrorFile Offset 70 - HRESULT 0x80020005
+Row 5 File Offset 180 ErrorFile Offset 105 - HRESULT 0x80020005
+Row 5 File Offset 180 ErrorFile Offset 105 - HRESULT 0x80004005

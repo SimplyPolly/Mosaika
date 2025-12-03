@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jopa\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\\u0423\u041F\\MosaikaCompany\\MosaikaCompany\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F13E699-C83C-42BA-9CAC-34E28E83F475}|MosaikaCompany\\MosaikaCompany.csproj|C:\\Users\\Jopa\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\\u0423\u041F\\MosaikaCompany\\MosaikaCompany\\mosaikacompany\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F13E699-C83C-42BA-9CAC-34E28E83F475}|MosaikaCompany\\MosaikaCompany.csproj|solutionrelative:mosaikacompany\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F13E699-C83C-42BA-9CAC-34E28E83F475}|MosaikaCompany\\MosaikaCompany.csproj|c:\\users\\jopa\\desktop\\\u0443\u0447\u0451\u0431\u0430\\\u0443\u043F\\mosaikacompany\\mosaikacompany\\mosaikacompany\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F13E699-C83C-42BA-9CAC-34E28E83F475}|MosaikaCompany\\MosaikaCompany.csproj|solutionrelative:mosaikacompany\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2951A2-6F04-47B2-B33D-CE537BFB0F98}|TestProject1\\TestProject1.csproj|c:\\users\\jopa\\desktop\\\u0443\u0447\u0451\u0431\u0430\\\u0443\u043F\\mosaikacompany\\mosaikacompany\\testproject1\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC2951A2-6F04-47B2-B33D-CE537BFB0F98}|TestProject1\\TestProject1.csproj|solutionrelative:testproject1\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F13E699-C83C-42BA-9CAC-34E28E83F475}|MosaikaCompany\\MosaikaCompany.csproj|c:\\users\\jopa\\desktop\\\u0443\u0447\u0451\u0431\u0430\\\u0443\u043F\\mosaikacompany\\mosaikacompany\\mosaikacompany\\module4dataprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F13E699-C83C-42BA-9CAC-34E28E83F475}|MosaikaCompany\\MosaikaCompany.csproj|solutionrelative:mosaikacompany\\module4dataprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC2951A2-6F04-47B2-B33D-CE537BFB0F98}|TestProject1\\TestProject1.csproj|c:\\users\\jopa\\desktop\\\u0443\u0447\u0451\u0431\u0430\\\u0443\u043F\\mosaikacompany\\mosaikacompany\\testproject1\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC2951A2-6F04-47B2-B33D-CE537BFB0F98}|TestProject1\\TestProject1.csproj|solutionrelative:testproject1\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\Users\\Jopa\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\\u0423\u041F\\MosaikaCompany\\MosaikaCompany\\TestProject1\\Test1.cs",
+              "RelativeDocumentMoniker": "TestProject1\\Test1.cs",
+              "ToolTip": "C:\\Users\\Jopa\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\\u0423\u041F\\MosaikaCompany\\MosaikaCompany\\TestProject1\\Test1.cs",
+              "RelativeToolTip": "TestProject1\\Test1.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAkwIYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T08:31:47.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MSTestSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Jopa\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\\u0423\u041F\\MosaikaCompany\\MosaikaCompany\\TestProject1\\MSTestSettings.cs",
+              "RelativeDocumentMoniker": "TestProject1\\MSTestSettings.cs",
+              "ToolTip": "C:\\Users\\Jopa\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\\u0423\u041F\\MosaikaCompany\\MosaikaCompany\\TestProject1\\MSTestSettings.cs",
+              "RelativeToolTip": "TestProject1\\MSTestSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T08:31:09.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Module4DataProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\Jopa\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\\u0423\u041F\\MosaikaCompany\\MosaikaCompany\\MosaikaCompany\\Module4DataProcessor.cs",
+              "RelativeDocumentMoniker": "MosaikaCompany\\Module4DataProcessor.cs",
+              "ToolTip": "C:\\Users\\Jopa\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\\u0423\u041F\\MosaikaCompany\\MosaikaCompany\\MosaikaCompany\\Module4DataProcessor.cs",
+              "RelativeToolTip": "MosaikaCompany\\Module4DataProcessor.cs",
+              "ViewState": "AgIAACMBAAAAAAAAAAAIwCYBAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T06:40:39.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Jopa\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\\u0423\u041F\\MosaikaCompany\\MosaikaCompany\\MosaikaCompany\\Form1.cs",
+              "RelativeDocumentMoniker": "MosaikaCompany\\Form1.cs",
+              "ToolTip": "C:\\Users\\Jopa\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\\u0423\u041F\\MosaikaCompany\\MosaikaCompany\\MosaikaCompany\\Form1.cs",
+              "RelativeToolTip": "MosaikaCompany\\Form1.cs",
+              "ViewState": "AgIAAD8BAAAAAAAAAAAjwFMBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T23:02:05.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Jopa\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\\u0423\u041F\\MosaikaCompany\\MosaikaCompany\\MosaikaCompany\\Form1.cs",
+              "RelativeDocumentMoniker": "MosaikaCompany\\Form1.cs",
+              "ToolTip": "C:\\Users\\Jopa\\Desktop\\\u0423\u0447\u0451\u0431\u0430\\\u0423\u041F\\MosaikaCompany\\MosaikaCompany\\MosaikaCompany\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MosaikaCompany\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T22:49:19.8Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
